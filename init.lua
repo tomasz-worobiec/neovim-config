@@ -10,4 +10,5 @@ require('tom.lazy')
 -- LSP --
 vim.lsp.enable({
     'clangd',
+    'rust-analyzer',
 })

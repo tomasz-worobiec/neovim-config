@@ -56,11 +56,6 @@ return {
             },
         }
 
-        -- Rust
-        lsp.rust_analyzer.setup {
-            cmd = { os.getenv('NVIM_LSP_RUST_ANALYZER_CMD') or 'rust-analyzer' },
-        }
-
         -- Vue.js
         lsp.vuels.setup {
             cmd = {
