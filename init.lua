@@ -11,4 +11,5 @@ require('tom.lazy')
 vim.lsp.enable({
     'clangd',
     'rust-analyzer',
+    'omnisharp',
 })
