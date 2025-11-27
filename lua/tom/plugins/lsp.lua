@@ -4,11 +4,6 @@ return {
     config = function()
         local lsp = require('lspconfig')
 
-        -- C
-        lsp.clangd.setup {
-            cmd = { os.getenv('NVIM_LSP_CLANGD_CMD') or 'clangd' },
-        }
-
         -- C#
         local omnisharp_extended = require('omnisharp_extended')
         lsp.omnisharp.setup {

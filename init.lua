@@ -6,3 +6,8 @@ require('tom.keymaps')
 
 -- Lazy --
 require('tom.lazy')
+
+-- LSP --
+vim.lsp.enable({
+    'clangd',
+})
