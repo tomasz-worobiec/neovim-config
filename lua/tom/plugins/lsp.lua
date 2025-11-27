@@ -27,14 +27,6 @@ return {
             cmd = { os.getenv('NVIM_LSP_NIL_LS_CMD') or 'nil' },
         }
 
-        -- Python
-        lsp.pyright.setup {
-            cmd = {
-                os.getenv('NVIM_LSP_PYRIGHT_CMD') or 'pyright-langserver',
-                '--stdio'
-            },
-        }
-
         -- Vue.js
         lsp.vuels.setup {
             cmd = {

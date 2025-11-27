@@ -12,4 +12,5 @@ vim.lsp.enable({
     'clangd',
     'rust-analyzer',
     'omnisharp',
+    'pyright',
 })
