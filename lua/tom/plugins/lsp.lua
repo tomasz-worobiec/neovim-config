@@ -4,14 +4,6 @@ return {
     config = function()
         local lsp = require('lspconfig')
 
-        -- javascript & typescript
-        lsp.ts_ls.setup {
-            cmd = {
-                os.getenv('NVIM_LSP_TYPESCRIPT_LS_CMD') or 'typescript-language-server',
-                '--stdio'
-            },
-        }
-
         -- Vue.js
         lsp.vuels.setup {
             cmd = {
