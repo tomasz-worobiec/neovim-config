@@ -4,11 +4,6 @@ return {
     config = function()
         local lsp = require('lspconfig')
 
-        -- Go
-        lsp.gopls.setup {
-            cmd = { os.getenv('NVIM_LSP_GOPLS_CMD') or 'gopls' },
-        }
-
         -- javascript & typescript
         lsp.ts_ls.setup {
             cmd = {

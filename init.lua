@@ -15,4 +15,5 @@ vim.lsp.enable({
     'pyright',
     'lua-language-server',
     'nil',
+    'gopls',
 })
