@@ -14,4 +14,5 @@ vim.lsp.enable({
     'omnisharp',
     'pyright',
     'lua-language-server',
+    'nil',
 })

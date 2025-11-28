@@ -17,11 +17,6 @@ return {
             },
         }
 
-        -- Nix
-        lsp.nil_ls.setup {
-            cmd = { os.getenv('NVIM_LSP_NIL_LS_CMD') or 'nil' },
-        }
-
         -- Vue.js
         lsp.vuels.setup {
             cmd = {
