@@ -17,11 +17,6 @@ return {
             },
         }
 
-        -- Lua
-        lsp.lua_ls.setup {
-            cmd = { os.getenv('NVIM_LSP_LUA_LS_CMD') or 'lua-language-server' },
-        }
-
         -- Nix
         lsp.nil_ls.setup {
             cmd = { os.getenv('NVIM_LSP_NIL_LS_CMD') or 'nil' },

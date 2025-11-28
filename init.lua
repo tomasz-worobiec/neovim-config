@@ -13,4 +13,5 @@ vim.lsp.enable({
     'rust-analyzer',
     'omnisharp',
     'pyright',
+    'lua-language-server',
 })
